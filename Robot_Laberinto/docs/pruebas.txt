@@ -1,0 +1,15 @@
+test_caminos (test_robot.Pruebas.test_caminos) ... ok
+test_cola (test_robot.Pruebas.test_cola) ... ok
+test_dfs (test_robot.Pruebas.test_dfs) ... ok
+test_optimo (test_robot.Pruebas.test_optimo) ... ok
+test_orden (test_robot.Pruebas.test_orden) ... ok
+test_pila (test_robot.Pruebas.test_pila) ... ok
+test_prioridad (test_robot.Pruebas.test_prioridad) ... ok
+test_rangos (test_robot.Pruebas.test_rangos) ... ok
+test_reporte (test_robot.Pruebas.test_reporte) ... ok
+test_semilla (test_robot.Pruebas.test_semilla) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.251s
+
+OK
